@@ -94,22 +94,6 @@ func main() {
 </tr>
 </table>
 
-### 🗄️ Database & ORM
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma&theme=dark" />
-
-</div>
-
-### 🛠️ Development Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode,linux&theme=dark" />
-
-</div>
-
 ## 👾 Pac-Man Contribution Graph
 
 <div align="center">
