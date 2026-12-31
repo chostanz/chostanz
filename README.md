@@ -15,8 +15,8 @@
 
 <br/>
 
-[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E879A9)](https://instagram.com/dewrahm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](YOUR_LINKEDIN_URL)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E879A9)](https://instagram.com/dewrahw)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/dewi-rahmawati-75a374276/)
 [![Medium](https://img.shields.io/badge/Medium-18181B?style=for-the-badge&logo=medium&logoColor=FFFFFF)](https://medium.com/@dewirahmawatie)
 
 </div>
