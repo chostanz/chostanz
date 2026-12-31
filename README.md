@@ -99,19 +99,3 @@ func main() {
 </div>
 
 ---
-
-## 🌐 Let's Connect!
-
-<div align="center">
-
-**Always open to learning, collaborating, and building something meaningful.**
-
-<a href="https://instagram.com/dewrahm">
-  <img src="https://img.shields.io/badge/Instagram-Follow-18181B?style=for-the-badge&logo=instagram&logoColor=E879A9" />
-</a>
-
-<a href="https://medium.com/@dewirahmawatie">
-  <img src="https://img.shields.io/badge/Medium-Read%20My%20Articles-18181B?style=for-the-badge&logo=medium&logoColor=FFFFFF" />
-</a>
-
-</div>
