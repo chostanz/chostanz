@@ -58,21 +58,41 @@ func main() {
 
 ## ⚡ Tech Stack & Tools
 
-### 💻 Programming Languages
+<table align="center">
+<tr>
+<td width="50%" align="center">
 
-<div align="center">
+### 💻 Languages
 
 <img src="https://skillicons.dev/icons?i=go,cpp,js,ts,python,php,html&theme=dark" />
 
-</div>
+</td>
+<td width="50%" align="center">
 
-### ⚙️ Backend Development
+### ⚙️ Backend & Frontend
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,vite,tailwind&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,go,react,vite,tailwind&theme=dark" />
+</td>
+</tr>
 
-</div>
+<tr>
+<td width="50%" align="center">
+
+### 🗄️ Database & ORM
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,prisma&theme=dark" />
+
+</td>
+<td width="50%" align="center">
+
+### 🛠️ Tools
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode,linux&theme=dark" />
+
+</td>
+</tr>
+</table>
 
 ### 🗄️ Database & ORM
 
